@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the repository and identify the exact release or commit used."
+title: "SWI Cancer Research"
+type: software
+version: "0.0.0"
+date-released: "2026-12-16"
+repository-code: "https://github.com/Kelronmos/SWI-CANCER-RESEARCH-an"
+authors:
+  - name: "Trusts Motion"
