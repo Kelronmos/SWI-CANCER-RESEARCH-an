@@ -29,6 +29,15 @@ Structured Workflow Intelligence (SWI) research-support prototype for cancer lit
 - `evidence-package.json` is a synthetic software demonstration. It is not scientific evidence, a clinical result, or proof of a cure.
 - Hashes establish integrity relative to the bytes hashed; they do not establish scientific truth.
 
+## Licensing scope
+
+The repository Apache-2.0 licence does not establish
+ownership or relicensing authority over every existing file.
+Unreviewed legacy and third-party material must not be
+assumed to be covered. See
+[Repository Licensing Scope](docs/LICENSING_SCOPE.md)
+and [NOTICE](NOTICE) for applicable limitations.
+
 ## Governance invariants
 
 `DATA != EVIDENCE != ADMISSION != AUTHORIZATION != ACTION`
