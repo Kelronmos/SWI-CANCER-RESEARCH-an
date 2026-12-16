@@ -13,3 +13,9 @@ must be reviewed before assuming they are eligible for Apache-2.0.
 SWI and Trusts Motion names, logos and marks are not licensed by
 the Apache licence. Third-party datasets, publications, APIs and
 assets remain subject to their original terms.
+
+Licensing scope:
+See docs/LICENSING_SCOPE.md for the file-level rights-review
+policy. Unreviewed legacy material is NOT_ESTABLISHED and must
+not be assumed to be covered by Apache-2.0. This notice does
+not establish ownership or grant rights in third-party works.

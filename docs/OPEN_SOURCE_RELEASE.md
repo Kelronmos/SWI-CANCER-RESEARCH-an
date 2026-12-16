@@ -23,3 +23,16 @@
 This is a proposed open-source governance overlay.
 It does not establish that the existing repository has passed
 all tests or that every existing file is eligible for Apache-2.0.
+
+## Licensing scope clarification
+
+See [LICENSING_SCOPE.md](LICENSING_SCOPE.md).
+
+The root LICENSE file does not independently establish
+copyright ownership or licensing authority over every
+existing repository file. Unreviewed legacy and third-party
+material must not be assumed to be covered by Apache-2.0.
+
+A completed file-level rights review is still required
+before claiming that the entire repository is uniformly
+licensed.
