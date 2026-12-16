@@ -1,0 +1,12 @@
+{
+  "name": "SWI Cancer Research",
+  "description": "Structured Workflow Intelligence research platform for traceable cancer literature, public-data discovery, hypothesis management, contradiction tracking and research governance. This software is a research-support prototype, not a diagnostic or treatment system and not evidence of a cancer cure.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ],
+  "documentation": {
+    "programmeBlueprint": "docs/PROGRAMME_BLUEPRINT.md",
+    "status": "PROTOTYPE_NOT_CLINICALLY_VALIDATED"
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "evidence_class": "SYNTHETIC_DEMONSTRATION",
+    "not_scientific_evidence": true,
+    "verification_status": "HASHES_REGENERATED_FROM_DECLARED_INPUT_AND_OUTPUT",
+    "execution_id": "SYNTHETIC-DEMO-0001",
+    "parent_execution": "0000000000000000000000000000000000000000000000000000000000000000",
+    "policy_version": "1.0",
+    "kernel_version": "1.0",
+    "input_hash": "2399eebef9d80dc292528c4cb074c42b13f7f89fb2a8480bc89a375fe0f2e41f",
+    "output_hash": "b540e9085cfe5e5928b1d862b3b688455d32782b2ccec68949bf53f172d35efa",
+    "proof_hash": "b540e9085cfe5e5928b1d862b3b688455d32782b2ccec68949bf53f172d35efa",
+    "receipt_hash": "b1ee30093f191fe73b274b45f5b1794760d802efad75439437dd2f22a5db7ce7",
+    "start_time": 1797397629.8668141,
+    "end_time": 1797397629.8688142,
+    "status": "completed",
+    "receipt": {
+      "execution_id": "SYNTHETIC-DEMO-0001",
+      "result": 838102050,
+      "parent_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "receipt_hash": "b1ee30093f191fe73b274b45f5b1794760d802efad75439437dd2f22a5db7ce7"
+    },
+    "task_input": {
+      "multiply": [
+        12345,
+        67890
+      ]
+    },
+    "hash_semantics": {
+      "input_hash": "SHA-256 of canonical task_input using the kernel serializer",
+      "output_hash": "SHA-256 of chained execution node using the kernel serializer",
+      "proof_hash": "Alias of output_hash for this demonstration",
+      "receipt_hash": "SHA-256 of receipt payload using the kernel serializer"
+    },
+    "limitations": [
+      "Synthetic arithmetic only.",
+      "Not cancer research data.",
+      "Not a scientific result, clinical result, or proof of therapeutic effect.",
+      "Hash integrity does not establish truth or authorization."
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "protocol": "SWI-UEP",
+  "version": "1.0",
+  "execution": {
+    "id": "",
+    "parent": "",
+    "timestamp": ""
+  },
+  "identity": {
+    "system": "",
+    "component": "",
+    "operator": ""
+  },
+  "input": {
+    "hash": "",
+    "type": ""
+  },
+  "process": {
+    "steps": []
+  },
+  "verification": {
+    "rules": [],
+    "results": []
+  },
+  "output": {
+    "hash": "",
+    "result": ""
+  },
+  "proof": {
+    "chain": "",
+    "signature": ""
+  },
+  "receipt": {
+    "status": "verified"
+  }
+}
