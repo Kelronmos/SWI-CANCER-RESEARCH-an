@@ -98,16 +98,21 @@ export function canonicalizeForHash(obj: unknown): string {
 }
 
 export async function computeSha256Hex(input: string): Promise<string> {
-  if (typeof globalThis.crypto !== 'undefined' && globalThis.crypto.subtle) {
-    const encoder = new TextEncoder();
-    const data = encoder.encode(input);
-    const hashBuffer = await globalThis.crypto.subtle.digest('SHA-256', data);
-    const bytes = Array.from(new Uint8Array(hashBuffer));
-    return bytes.map((b) => b.toString(16).padStart(2, '0')).join('');
+  const subtle = globalThis.crypto?.subtle;
+
+  if (!subtle) {
+    throw new Error(
+      'SHA-256 unavailable: Web Crypto API is required in this runtime.',
+    );
   }
-  // Fallback for older Node environments without globalThis.crypto.subtle
-  const { createHash } = await import('node:crypto');
-  return createHash('sha256').update(input).digest('hex');
+
+  const encoder = new TextEncoder();
+  const data = encoder.encode(input);
+  const hashBuffer = await subtle.digest('SHA-256', data);
+
+  return Array.from(new Uint8Array(hashBuffer))
+    .map((byte) => byte.toString(16).padStart(2, '0'))
+    .join('');
 }
 
 export async function hashEvidenceRecord(record: SwiEvidenceRecord): Promise<string> {
